@@ -32,5 +32,6 @@
  q.set('utm_source',quelle);q.delete('fbclid');
  try{history.replaceState(null,'',location.pathname+'?'+q+location.hash)}catch(e){}
  // Klicks: GoatCounter wertet utm_source bei Ereignissen nicht aus, daher Herkunft am Button mitgeben.
- document.querySelectorAll('[data-goatcounter-click]').forEach(function(a){a.dataset.goatcounterReferrer=quelle});
+ // Der Zusatz „Klick“ trennt in „Top referrers“ Amazon-Klicks von Seitenbesuchen.
+ document.querySelectorAll('[data-goatcounter-click]').forEach(function(a){a.dataset.goatcounterReferrer=quelle+' Klick'});
 })();

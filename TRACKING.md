@@ -17,9 +17,14 @@ Die Button-Ereignisse verwenden die offizielle data-goatcounter-click-Einbindung
 
 ## Herkunft: TikTok oder Instagram
 
-`quelle.js` bestimmt die Herkunft und übergibt sie bei Besuchen und Klicks einheitlich als „TikTok“, „Instagram“ oder „Facebook“. Reihenfolge: `utm_source` im Link, Kennung der App im Browser, verweisende Seite. Ohne Hinweis bleibt der Eintrag „(unknown)“.
+`quelle.js` bestimmt die Herkunft und übergibt sie einheitlich bei Besuchen und Klicks. Reihenfolge: `utm_source` im Link, Kennung der App im Browser, verweisende Seite. Ohne Hinweis bleibt der Eintrag „(unknown)“.
 
-Ablesen: Unter „Top referrers“ auf TikTok oder Instagram klicken, dann erscheinen Besuche und Amazon-Klicks dieser Quelle. Oder auf einen Eintrag unter „Pages“ klicken, dann erscheint seine Herkunft. Die Zahl unter „Top referrers“ ist die Summe aus Besuchen und Klicks.
+| Top referrers | Bedeutung |
+|---|---|
+| tiktok / instagram | Seitenbesuche von dort |
+| tiktok klick / instagram klick | Amazon-Klicks dieser Besucher |
+
+GoatCounter schreibt die Namen klein. Welches Produkt geklickt wurde: auf den Eintrag klicken, oder unter „Pages“ auf das Produkt.
 
 Bis 01.01.2027 hieß Instagram „ig“, TikTok war in „(unknown)“ enthalten, und Klicks hatten keine Herkunft.
 
