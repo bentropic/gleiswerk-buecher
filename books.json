@@ -16,5 +16,8 @@
   },
   "zuege": {
     "amazonUrl": "https://www.amazon.de/dp/B0HXFWR8FF"
+  },
+  "shirt": {
+    "amazonUrl": ""
   }
 }
