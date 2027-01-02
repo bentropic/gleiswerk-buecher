@@ -35,7 +35,7 @@ Bis 01.01.2027 hieß Instagram „ig“, TikTok war in „(unknown)“ enthalten
 
 Instagram hängt `utm_source=ig` im Profil selbst an, dort ist nichts zu ändern.
 
-Shirt-Button freischalten: Amazon-Link in `books.json` unter `shirt` eintragen. Bis dahin steht dort „Bald bei Amazon erhältlich“.
+Der Amazon-Link zum Shirt steht in `books.json` unter `shirt` und in `index.html`.
 
 Statistik nach einem echten Besuch und Klick je Buch im Dashboard prüfen. Eigene Testbesuche können in der Statistik auftauchen.
 
